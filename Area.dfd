@@ -1,0 +1,42 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+21
+' Ingrese los datos '
+5
+1
+5
+a,b,c
+6
+1
+1
+p
+11
+(a+b+c) / 2
+7
+0
+1
+30
+(p > a) AND (p > b) AND (p >c)
+4
+1
+22
+' No es un triángulo '
+13
+6
+1
+4
+Area
+38
+(p* (p - a) * (p - b) * (p - c))^(1/2)
+4
+1
+22
+' Si es un triángulo '
+13
+1
